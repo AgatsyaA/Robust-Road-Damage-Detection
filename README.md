@@ -3,9 +3,13 @@
 A YOLO-Based Approach to Smart Infrastructure Monitoring
 
 Author: Agatsya Acharya
+
 University: Rice University
+
 Course: ELEC/COMP 576 – Deep Learning
+
 Project Type: Individual Research Project
+
 Year: 2026
 
 1. Project Overview
